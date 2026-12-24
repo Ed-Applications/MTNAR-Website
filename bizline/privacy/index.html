@@ -15,7 +15,7 @@
 <body>
   <main class="wrap policy">
     <h1>Bizline Privacy Policy</h1>
-    <p class="updated">Last updated November 3, 2026</p>
+    <p class="updated">Last updated December 24, 2026</p>
 <p>Bizline is an app for texting from your VoIP.ms numbers. It is not made by VoIP.ms and is not affiliated with or endorsed by VoIP.ms.</p>
 <p>Bizline runs on Android (from Google Play) and iPhone (from the App Store). This policy covers both; <strong>On iPhone</strong> below lists what differs.</p>
 <h2>Deleting Your Data</h2>
@@ -23,11 +23,13 @@
 <li><strong>Feedback you sent</strong> (<strong>Settings → Support → Send Feedback</strong>) is the only data the Bizline developer receives. To have it deleted, email <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#109;&#105;&#100;&#100;&#108;&#101;&#116;&#110;&#97;&#117;&#116;&#111;&#114;&#101;&#112;&#97;&#105;&#114;&#46;&#99;&#111;&#109;">&#105;&#110;&#102;&#111;&#64;&#109;&#105;&#100;&#100;&#108;&#101;&#116;&#110;&#97;&#117;&#116;&#111;&#114;&#101;&#112;&#97;&#105;&#114;&#46;&#99;&#111;&#109;</a> with the subject <em>Bizline data deletion</em> and the email address you gave in the form (if any). It is deleted within 30 days, and you get a reply when it's done.</li>
 <li><strong>Everything on your phone</strong> (messages, pictures, call lists, voicemails, recordings, quick replies, settings and your sign-in): delete conversations in the app, use <strong>Settings → Phone &amp; Data → Backup &amp; Restore → Delete All Messages</strong>, sign out choosing <strong>Delete</strong>, or uninstall Bizline, which removes everything it kept.</li>
 <li><strong>At VoIP.ms:</strong> your messages, call records, voicemails and recordings are kept by VoIP.ms under its own policy. Delete them in your VoIP.ms account or ask VoIP.ms.</li>
+<li><strong>Messages to a Facebook Page:</strong> if you wrote to a business's Facebook Page that uses Bizline, see <a href="/bizline/data-deletion/">Deleting Facebook Data</a>.</li>
 </ul>
 <h2>What the App Keeps on Your Phone</h2>
 <ul>
 <li><strong>Your messages</strong> with each number, the pictures in them (in the app's private storage, under 500 MB), your drafts, and which conversations you archived (and when you last put one back).</li>
 <li><strong>Your VoIP.ms email</strong>, and your <strong>API password</strong> in your phone's secure storage (never in the app's log or settings).</li>
+<li><strong>Your Facebook Page's messages</strong> (only on a device you connect in <strong>Settings → Messages → Facebook Messages</strong>, v1.27): the customers' names, the messages Bizline has read, any reply you've typed but not sent, and the last check's time, in the app's database; the device's own key in your phone's secure storage. Pictures in them are shown, not saved. Never in an export or a backup. Removed when you disconnect, use <strong>Delete All Messages</strong>, or sign out choosing <strong>Delete</strong>.</li>
 <li><strong>Names from your contacts</strong>, only if you turn on <strong>Show Contact Names</strong>, and only for numbers you have a conversation with.</li>
 <li><strong>Your quick replies</strong> (your saved messages), in the app's database, so an export carries them.</li>
 <li><strong>Your settings</strong>, and an <strong>app log</strong> of what the app did (never message text, passwords, full phone numbers or names).</li>
@@ -35,11 +37,12 @@
 <p>All of it stays in the app's private storage, which other apps can't read. The app doesn't encrypt its database itself: Android keeps it private to the app. None of it goes to Google's cloud backup or to a new phone by device transfer.</p>
 <h2>What the App Sends, and to Whom</h2>
 <ul>
-<li><strong>Only to VoIP.ms</strong> (voip.ms): your email and API password with each request, to read your numbers and messages and to send the texts and pictures you send. Pictures are downloaded only from VoIP.ms.</li>
+<li><strong>To VoIP.ms</strong> (voip.ms): your email and API password with each request, to read your numbers and messages and to send the texts and pictures you send. Pictures are downloaded only from VoIP.ms.</li>
 <li><strong>Instant Alerts</strong> (only if you turn them on, v0.90): your phone's push address from Google (Firebase Cloud Messaging) and a random code go to Bizline's alert service (bizline-push.edhensel3.workers.dev, run on Cloudflare), which keeps them until you turn Instant Alerts off. Each texting number's <strong>SMS URL Callback</strong> in VoIP.ms is set to that service's address with the code; when a text arrives, VoIP.ms sends it only the number that got the text, and the service sends your phone a push through Google saying a text arrived. The service never receives, keeps or logs the text, who sent it, your password or your contacts. Turning Instant Alerts off or signing out puts each number's callback back and deletes the code and push address from the service. The app keeps the code, your numbers' earlier callback addresses and which numbers it changed in its settings.</li>
+<li><strong>Facebook Messages</strong> (only on a device you connect with a connection code, v1.27): the app reads your Facebook Page's Messenger chats through your own Bizline Facebook service (run on Cloudflare), never from Facebook directly. The service gets the connection code once, then a random device code, the kind of device and its push address from Google or Apple. It keeps those, the time of each chat's last message and Facebook's code for it, until you disconnect. It asks Facebook for the chats and passes them to your device, and never keeps or logs a message's words, a name or a picture. When a customer writes, it sends your device a push saying only that something arrived. Facebook (Meta) keeps the messages under its own policy. Not connected, the app sends that service nothing. <strong>Reply in Business Suite</strong> puts the words you typed on your device's clipboard and opens Business Suite; the app sends them nowhere.</li>
 <li><strong>Bizline Pro</strong> (v0.107): Google Play handles the subscription and its payment; Bizline never sees your card. The app asks Google Play whether Pro is owned, and keeps only when it last said so, in its settings.</li>
 <li><strong>Crash reports</strong> (v0.105; on unless you turn off <strong>Settings → Phone &amp; Data → Privacy → Send Crash Reports</strong>): when the app crashes, Google's Firebase Crashlytics receives the kind of error and where in the app's code it happened, with the app version, phone model, Android version and a random install code Crashlytics makes. Never the error's own words, your messages, phone numbers, contacts, voicemails, call records, email or passwords. Google keeps crash reports for 90 days. Turned off, nothing is sent.</li>
-<li><strong>Nothing to us, to Anthropic, or to anyone else</strong>, except feedback you send yourself (below), crash reports (above) and Instant Alerts if you turn them on (above). The app has no ads, no analytics and no tracking.</li>
+<li><strong>Nothing to us, to Anthropic, or to anyone else</strong>, except feedback you send yourself (below), crash reports (above), Instant Alerts if you turn them on (above) and your own Facebook service if you connect it (above). The app has no ads, no analytics and no tracking.</li>
 <li><strong>Feedback you send</strong> (<strong>Settings → Support → Send Feedback</strong>, v0.76) goes to the Bizline team's Google Form (docs.google.com), only when you tap <strong>Send</strong>: what it's about, the part of the app, your message, your email if you give it, and, with <strong>Include App and Phone Details</strong> ticked, the app version, phone model, Android version, whether calling is set up and how many numbers you have. The page lists them before you send. Nothing else goes: no phone numbers, contacts, messages, voicemails, call records or passwords. A message not sent yet is kept in the app's settings until it's sent or you clear it.</li>
 <li>A <strong>web link</strong> you tap in a message opens in your phone's browser or the app that owns it.</li>
 <li>An <strong>export file</strong> goes only where you save it, with a password if you chose one.</li>
@@ -48,11 +51,12 @@
 <li>The <strong>Calling Test</strong> (Debug &amp; Testing only) connects the same way with a SIP username and password you type for the test; they are never saved.</li>
 </ul>
 <h2>Notifications</h2>
-<p>A notification shows who texted and the start of the text. On the lock screen, your phone's own setting decides whether the text shows. With <strong>Hide Message Text</strong>, notifications say only <em>New message</em>.</p>
+<p>A notification shows who texted and the start of the text. On the lock screen, your phone's own setting decides whether the text shows. With <strong>Hide Message Text</strong>, notifications say only <em>New message</em>. A Facebook message's notification follows the same choices (<em>New Facebook message</em>).</p>
 <h2>On iPhone</h2>
 <ul>
 <li><strong>Storage:</strong> the same things are kept, in Bizline's private folders on the iPhone, protected by iOS. They're excluded from iCloud and computer backups, so they don't move to a new iPhone by a backup. Your API password and calling password are kept in the iPhone's keychain, for this iPhone only; deleting Bizline and installing it again starts signed out.</li>
 <li><strong>Instant Alerts:</strong> the push address comes from Apple's push service (APNs), through Google's Firebase Cloud Messaging. The alert says only <em>Bizline: New text</em>; it never carries the text, who sent it or the number. The rest is as above.</li>
+<li><strong>Facebook Messages:</strong> as above; the alert says only <em>Bizline: New Facebook message</em>.</li>
 <li><strong>Bizline Pro:</strong> the App Store handles the purchase and its payment; Bizline never sees your card or your Apple Account. The app asks the App Store which Bizline Pro products this Apple Account owns.</li>
 <li><strong>Crash reports:</strong> as above, with the iPhone's model and iOS version.</li>
 <li><strong>Feedback:</strong> as above, with the iPhone's model and iOS version.</li>
@@ -103,7 +107,7 @@
 </tr>
 </tbody>
 </table>
-<p>| <code>com.google.android.c2dm.permission.RECEIVE</code> | Added by Google's push messaging (v0.90): receiving Instant Alerts' wake-up. Not asked; nothing personal. |
+<p>| <code>com.google.android.c2dm.permission.RECEIVE</code> | Added by Google's push messaging (v0.90): receiving the wake-up of Instant Alerts and Facebook Messages. Not asked; nothing personal. |
 | <code>com.android.vending.BILLING</code> | Added by Google Play Billing (v0.107): buying Bizline Pro. Not asked; nothing personal. |</p>
 <p>Camera, photos and files are chosen through Android's own camera app and pickers, so the app asks for no camera or storage permission. <strong>Save to Photos</strong> (v1.7) adds a picture or video to the gallery through Android's media store, which needs no permission on Android 10 and newer; <strong>Share</strong> hands a copy only to the app you pick in Android's share sheet. Bizline sends an attachment nowhere by itself, and its copy is deleted at the next start.</p>
 <h2>How Long Things Are Kept, and Deleting Them</h2>
